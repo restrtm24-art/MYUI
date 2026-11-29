@@ -2,7 +2,7 @@
 
 **MYUI** is a custom Android launcher and lock screen built with **Kotlin**, inspired by space and made with attention to detail.
 
-> ⚠️ **Note:** This is **not the final version** of the project. There may be bugs and unfinished features. If you find an issue — **please report it** in Issues or message me on Telegram (add your username here).
+> ⚠️ **Note:** This is **not the final version** of the project. There may be bugs and unfinished features. If you find an issue — **please report it** in Issues or message me on Telegram (@old_cookie_crumbs).
 
 ## Features:
 - 🌌 **Space background** (not built-in — the author set it manually as a personal customization)
@@ -24,5 +24,3 @@
 - Add an Easter egg
 - Fix bugs reported by users
 
-## Author:
-Built by an 11-year-old developer. Named MYUI because it's better than ONE UI 😎
